@@ -104,14 +104,7 @@ SHAP (SHapley Additive Explanations) is used to explain:
 - why employees were flagged
 - which behavioural indicators contributed most to predictions
 
----
-
-## 📸 Prototype Screenshots
-
-(Add screenshots here)
-
----
 
 ## 👨‍💻 Author
 
-Your Name
+Yowa Kabeya
